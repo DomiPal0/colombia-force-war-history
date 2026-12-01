@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-25 12:44 UTC",
+  "updated_at": "2026-12-01 21:26 UTC",
   "warSize": "15v15",
   "players": [
     {
       "id": "siniestro-slgdo",
       "name": "SINIESTRO",
       "line": "Def",
-      "objective": ""
+      "objective": "1"
     },
     {
       "id": "mayor",
