@@ -1,12 +1,36 @@
 {
-  "updated_at": "2026-11-30 04:12 UTC",
+  "updated_at": "2026-12-01 03:47 UTC",
   "refresh_pages": 1,
   "alliance": {
-    "glory": "21,401",
-    "rank": "#101",
-    "division": "Triumphant #101"
+    "glory": "21,293",
+    "rank": "#104",
+    "division": "Triumphant #104"
   },
   "wars": [
+    {
+      "page": 1,
+      "title": "COLOMBIA FORCE vs Easy INPS 90104",
+      "date": "2026/12/01",
+      "left": {
+        "name": "COLOMBIA FORCE",
+        "rank": "#101",
+        "glory": "21,293",
+        "division": "Triumphant #101"
+      },
+      "right": {
+        "name": "Easy INPS 90104",
+        "rank": "#66",
+        "glory": "22,803",
+        "division": "Triumphant #66"
+      },
+      "result": "-108",
+      "stars": [
+        "—",
+        "—"
+      ],
+      "size": "—",
+      "notes": "Close War"
+    },
     {
       "page": 1,
       "title": "COLOMBIA FORCE vs ESH YES",
