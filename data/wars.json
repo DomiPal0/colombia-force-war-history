@@ -1,12 +1,36 @@
 {
-  "updated_at": "2026-12-02 18:13 UTC",
+  "updated_at": "2026-12-03 15:50 UTC",
   "refresh_pages": 1,
   "alliance": {
     "glory": "21,229",
-    "rank": "#104",
-    "division": "Triumphant #104"
+    "rank": "#109",
+    "division": "Triumphant #109"
   },
   "wars": [
+    {
+      "page": 1,
+      "title": "COLOMBIA FORCE vs PURGATORY",
+      "date": "2026/12/03",
+      "left": {
+        "name": "COLOMBIA FORCE",
+        "rank": "#104",
+        "glory": "21,229",
+        "division": "Triumphant #104"
+      },
+      "right": {
+        "name": "PURGATORY",
+        "rank": "#37",
+        "glory": "23,898",
+        "division": "Triumphant #37"
+      },
+      "result": "-64",
+      "stars": [
+        "—",
+        "—"
+      ],
+      "size": "—",
+      "notes": "—"
+    },
     {
       "page": 1,
       "title": "COLOMBIA FORCE vs Easy INPS 90104",
