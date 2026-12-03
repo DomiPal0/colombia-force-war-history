@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 16:22 UTC",
+  "updated_at": "2026-12-03 16:27 UTC",
   "warSize": "15v15",
   "selectedIds": [
     "b-2-spirit",
@@ -137,12 +137,6 @@
       "name": "Tracia",
       "line": "Def",
       "objective": "libre"
-    },
-    {
-      "id": "palito-mx7rifnx",
-      "name": "Palito",
-      "line": "Def",
-      "objective": ""
     }
   ]
 }
