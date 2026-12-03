@@ -1,28 +1,62 @@
 {
-  "updated_at": "2026-12-01 21:26 UTC",
+  "updated_at": "2026-12-03 16:22 UTC",
   "warSize": "15v15",
+  "selectedIds": [
+    "b-2-spirit",
+    "bruce-wayne",
+    "civil-war",
+    "coronel",
+    "litozd",
+    "jujo",
+    "siniestro-slgdo"
+  ],
+  "showOnlySelected": true,
   "players": [
     {
-      "id": "siniestro-slgdo",
-      "name": "SINIESTRO",
-      "line": "Def",
-      "objective": "1"
-    },
-    {
-      "id": "mayor",
-      "name": "Mayor",
+      "id": "amaru83",
+      "name": "AMARU83",
       "line": "Atk",
       "objective": ""
     },
     {
-      "id": "stronghold",
-      "name": "Stronghold",
-      "line": "Def",
+      "id": "b-2-spirit",
+      "name": "B-2 Spirit",
+      "line": "Atk",
+      "objective": "1, libre"
+    },
+    {
+      "id": "barinas",
+      "name": "Barinas",
+      "line": "Atk",
       "objective": ""
+    },
+    {
+      "id": "bruce-wayne",
+      "name": "Bruce Wayne",
+      "line": "Atk",
+      "objective": "3, 4"
     },
     {
       "id": "buddha",
       "name": "ɮʊɖɖɦǟ",
+      "line": "Atk",
+      "objective": ""
+    },
+    {
+      "id": "civil-war",
+      "name": "Civil War",
+      "line": "Atk",
+      "objective": "5, 6"
+    },
+    {
+      "id": "coronel",
+      "name": "Coronel",
+      "line": "Atk",
+      "objective": "7, 8"
+    },
+    {
+      "id": "escipion",
+      "name": "ESCIPION",
       "line": "Atk",
       "objective": ""
     },
@@ -33,8 +67,32 @@
       "objective": ""
     },
     {
-      "id": "b-2-spirit",
-      "name": "B-2 Spirit",
+      "id": "hattori",
+      "name": "HATTORI",
+      "line": "Atk",
+      "objective": ""
+    },
+    {
+      "id": "jujo",
+      "name": "Jujo",
+      "line": "Def",
+      "objective": "15,14,13 espiar 1,2,4"
+    },
+    {
+      "id": "litozd",
+      "name": "LITOZD",
+      "line": "Def",
+      "objective": "15,14,13 espiar 1,2,4"
+    },
+    {
+      "id": "mayor",
+      "name": "Mayor",
+      "line": "Atk",
+      "objective": ""
+    },
+    {
+      "id": "mirror",
+      "name": "MIRROR",
       "line": "Atk",
       "objective": ""
     },
@@ -45,40 +103,10 @@
       "objective": ""
     },
     {
-      "id": "jujo",
-      "name": "Jujo",
+      "id": "siniestro-slgdo",
+      "name": "SINIESTRO",
       "line": "Def",
-      "objective": ""
-    },
-    {
-      "id": "tracia",
-      "name": "Tracia",
-      "line": "Def",
-      "objective": ""
-    },
-    {
-      "id": "teo",
-      "name": "Teo",
-      "line": "Atk",
-      "objective": ""
-    },
-    {
-      "id": "civil-war",
-      "name": "Civil War",
-      "line": "Atk",
-      "objective": ""
-    },
-    {
-      "id": "bruce-wayne",
-      "name": "Bruce Wayne",
-      "line": "Atk",
-      "objective": ""
-    },
-    {
-      "id": "suleyman",
-      "name": "Süleyman",
-      "line": "Def",
-      "objective": ""
+      "objective": "15,14,13 espiar 1,2,4"
     },
     {
       "id": "stellium",
@@ -87,45 +115,33 @@
       "objective": ""
     },
     {
-      "id": "escipion",
-      "name": "ESCIPION",
-      "line": "Atk",
-      "objective": ""
-    },
-    {
-      "id": "litozd",
-      "name": "LITOZD",
+      "id": "stronghold",
+      "name": "Stronghold",
       "line": "Def",
-      "objective": ""
+      "objective": "libre"
     },
     {
-      "id": "coronel",
-      "name": "Coronel",
+      "id": "suleyman",
+      "name": "Süleyman",
+      "line": "Def",
+      "objective": "libre"
+    },
+    {
+      "id": "teo",
+      "name": "Teo",
       "line": "Atk",
       "objective": ""
     },
     {
-      "id": "barinas",
-      "name": "Barinas",
-      "line": "Atk",
-      "objective": ""
+      "id": "tracia",
+      "name": "Tracia",
+      "line": "Def",
+      "objective": "libre"
     },
     {
-      "id": "hattori",
-      "name": "HATTORI",
-      "line": "Atk",
-      "objective": ""
-    },
-    {
-      "id": "amaru83",
-      "name": "AMARU83",
-      "line": "Atk",
-      "objective": ""
-    },
-    {
-      "id": "mirror",
-      "name": "MIRROR",
-      "line": "Atk",
+      "id": "palito-mx7rifnx",
+      "name": "Palito",
+      "line": "Def",
       "objective": ""
     }
   ]
