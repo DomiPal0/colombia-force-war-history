@@ -59,7 +59,7 @@ function parseObjective(raw: string): ParsedObjective {
   }
 
   const tokens = cleaned
-    .split(/\s+-\s+/)
+    .split(/\s*(?:,\s*|\s+-\s+)\s*/)
     .map((part) => part.trim())
     .filter(Boolean);
 
@@ -68,10 +68,6 @@ function parseObjective(raw: string): ParsedObjective {
 
   for (const token of tokens) {
     const lower = token.toLowerCase();
-    if (lower === 'libre' || lower === 'esperar') {
-      trailing = lower;
-      continue;
-    }
 
     if (lower === 'espiar') {
       segments.push({ type: 'spy', bases: [] });
@@ -86,10 +82,18 @@ function parseObjective(raw: string): ParsedObjective {
       continue;
     }
 
-    if (/^\d+$/.test(token)) {
-      const baseNum = Number(token);
-      if (Number.isFinite(baseNum) && baseNum > 0) {
-        segments.push({ type: 'attack', base: baseNum });
+    const words = token.split(/\s+/).filter(Boolean);
+    for (const word of words) {
+      const wLower = word.toLowerCase();
+      if (wLower === 'libre' || wLower === 'esperar') {
+        trailing = wLower;
+        continue;
+      }
+      if (/^\d+$/.test(word)) {
+        const baseNum = Number(word);
+        if (Number.isFinite(baseNum) && baseNum > 0) {
+          segments.push({ type: 'attack', base: baseNum });
+        }
       }
     }
   }
@@ -290,6 +294,16 @@ export interface WarPlanReportEntry {
   isDefenseGroup?: boolean;
 }
 
+export function formatObjectiveWithCommas(raw: string): string {
+  const cleaned = raw.replace(/,\s*$/, '').trim();
+  if (!cleaned) return '';
+  const parts = cleaned
+    .split(/\s*(?:,\s*|\s+-\s+)\s*/)
+    .map((part) => part.trim())
+    .filter(Boolean);
+  return parts.length > 0 ? parts.join(', ') : cleaned;
+}
+
 export function buildShareReportEntries(
   players: WarPlanPlayer[],
 ): WarPlanReportEntry[] {
@@ -297,7 +311,7 @@ export function buildShareReportEntries(
   const defenseObjectives: string[] = [];
 
   for (const player of players) {
-    const objective = player.objective.trim();
+    const objective = formatObjectiveWithCommas(player.objective);
     if (!objective) continue;
 
     if (player.line === 'Def') {
@@ -317,7 +331,7 @@ export function buildShareReportEntries(
     entries.push({
       name: 'Defensivos',
       line: 'Def',
-      objective: defenseObjectives.join(' / '),
+      objective: defenseObjectives.join(', '),
       isDefenseGroup: true,
     });
   }
@@ -345,27 +359,12 @@ export function buildWhatsAppReportText(
       0,
     );
     const nameColWidth = maxNameLen + 3;
-    const indentPad = ' '.repeat(nameColWidth);
 
     lines.push('```');
     for (const entry of entries) {
       const nameChars = Array.from(entry.name).length;
       const namePad = ' '.repeat(Math.max(1, nameColWidth - nameChars));
-      const parts = entry.objective
-        .split(/\s+-\s+/)
-        .map((part) => part.trim())
-        .filter(Boolean);
-
-      if (parts.length <= 3) {
-        const formattedObj =
-          parts.length > 0 ? parts.join(' | ') : entry.objective;
-        lines.push(`${entry.name}${namePad}${formattedObj}`);
-      } else {
-        const firstLine = parts.slice(0, 3).join(' | ');
-        const restLine = parts.slice(3).join(' | ');
-        lines.push(`${entry.name}${namePad}${firstLine}`);
-        lines.push(`${indentPad}| ${restLine}`);
-      }
+      lines.push(`${entry.name}${namePad}${formatObjectiveWithCommas(entry.objective)}`);
     }
     lines.push('```');
   }

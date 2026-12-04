@@ -376,6 +376,10 @@ export async function saveWarPlanToGitHub(params: {
   const nextSnapshot: WarPlanSnapshot = {
     updated_at: formatUtcNow(),
     warSize: params.plan.warSize,
+    selectedIds: Array.isArray(params.plan.selectedIds)
+      ? params.plan.selectedIds
+      : [],
+    showOnlySelected: Boolean(params.plan.showOnlySelected),
     players: params.plan.players,
   };
 
