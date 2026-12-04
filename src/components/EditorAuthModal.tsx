@@ -85,7 +85,7 @@ export function EditorAuthModal({
         if (e.target === e.currentTarget && !isVerifying) onClose();
       }}
     >
-      <div className="w-full max-w-md rounded-xl border-2 border-[#3b5573] bg-[#0f1b2b] p-5 shadow-2xl">
+      <div className="max-h-[90dvh] w-full max-w-md min-w-0 overflow-y-auto rounded-xl border-2 border-[#3b5573] bg-[#0f1b2b] p-5 shadow-2xl">
         <div className="flex items-start justify-between gap-3">
           <div className="flex items-center gap-2.5">
             <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[#3b5573] bg-[#101c2d] text-[#c6f36b]">
@@ -131,8 +131,10 @@ export function EditorAuthModal({
                 onChange={(e) => setToken(e.target.value)}
                 placeholder="github_pat_..."
                 autoComplete="off"
+                autoCapitalize="none"
+                autoCorrect="off"
                 spellCheck={false}
-                className="w-full rounded-lg border-2 border-[#3b5573] bg-[#101c2d] py-2 pl-3 pr-10 font-mono text-xs text-white placeholder:text-slate-500 transition focus:border-[#c6f36b] focus:outline-none"
+                className="touch-manipulation w-full min-w-0 rounded-lg border-2 border-[#3b5573] bg-[#101c2d] py-2 pl-3 pr-10 font-mono text-base text-white placeholder:text-slate-500 transition focus:border-[#c6f36b] focus:outline-none sm:text-xs"
               />
               <button
                 type="button"
@@ -168,8 +170,10 @@ export function EditorAuthModal({
               onChange={(e) => setRepo(e.target.value)}
               placeholder="DomiPal0/colombia-force-war-history"
               autoComplete="off"
+              autoCapitalize="none"
+              autoCorrect="off"
               spellCheck={false}
-              className="mt-1.5 w-full rounded-lg border-2 border-[#3b5573] bg-[#101c2d] px-3 py-2 font-mono text-xs text-white placeholder:text-slate-500 transition focus:border-[#c6f36b] focus:outline-none"
+              className="touch-manipulation mt-1.5 w-full min-w-0 rounded-lg border-2 border-[#3b5573] bg-[#101c2d] px-3 py-2 font-mono text-base text-white placeholder:text-slate-500 transition focus:border-[#c6f36b] focus:outline-none sm:text-xs"
             />
           </div>
 
