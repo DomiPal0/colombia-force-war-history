@@ -12,5 +12,7 @@ export interface WarPlanPlayer {
 export interface WarPlanSnapshot {
   updated_at: string;
   warSize: WarPlanSize;
+  selectedIds?: string[];
+  showOnlySelected?: boolean;
   players: WarPlanPlayer[];
 }
