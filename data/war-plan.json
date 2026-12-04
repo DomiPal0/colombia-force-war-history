@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03 16:27 UTC",
-  "warSize": "15v15",
+  "updated_at": "2026-12-04 00:07 UTC",
+  "warSize": "10v10",
   "selectedIds": [
     "b-2-spirit",
     "bruce-wayne",
@@ -8,7 +8,10 @@
     "coronel",
     "litozd",
     "jujo",
-    "siniestro-slgdo"
+    "siniestro-slgdo",
+    "amaru83",
+    "barinas",
+    "buddha"
   ],
   "showOnlySelected": true,
   "players": [
@@ -16,43 +19,43 @@
       "id": "amaru83",
       "name": "AMARU83",
       "line": "Atk",
-      "objective": ""
+      "objective": "libre"
     },
     {
       "id": "b-2-spirit",
       "name": "B-2 Spirit",
       "line": "Atk",
-      "objective": "1, libre"
+      "objective": "3, 4"
     },
     {
       "id": "barinas",
       "name": "Barinas",
       "line": "Atk",
-      "objective": ""
+      "objective": "libre"
     },
     {
       "id": "bruce-wayne",
       "name": "Bruce Wayne",
       "line": "Atk",
-      "objective": "3, 4"
+      "objective": "5, esperar"
     },
     {
       "id": "buddha",
       "name": "ɮʊɖɖɦǟ",
       "line": "Atk",
-      "objective": ""
+      "objective": "7, 8"
     },
     {
       "id": "civil-war",
       "name": "Civil War",
       "line": "Atk",
-      "objective": "5, 6"
+      "objective": "6"
     },
     {
       "id": "coronel",
       "name": "Coronel",
       "line": "Atk",
-      "objective": "7, 8"
+      "objective": "esperar"
     },
     {
       "id": "escipion",
@@ -76,13 +79,13 @@
       "id": "jujo",
       "name": "Jujo",
       "line": "Def",
-      "objective": "15,14,13 espiar 1,2,4"
+      "objective": "9,10 espiar 1,2"
     },
     {
       "id": "litozd",
       "name": "LITOZD",
       "line": "Def",
-      "objective": "15,14,13 espiar 1,2,4"
+      "objective": "9,10 espiar 1,2"
     },
     {
       "id": "mayor",
@@ -106,7 +109,7 @@
       "id": "siniestro-slgdo",
       "name": "SINIESTRO",
       "line": "Def",
-      "objective": "15,14,13 espiar 1,2,4"
+      "objective": "9,10 espiar 1,2"
     },
     {
       "id": "stellium",
@@ -118,13 +121,13 @@
       "id": "stronghold",
       "name": "Stronghold",
       "line": "Def",
-      "objective": "libre"
+      "objective": ""
     },
     {
       "id": "suleyman",
       "name": "Süleyman",
       "line": "Def",
-      "objective": "libre"
+      "objective": ""
     },
     {
       "id": "teo",
@@ -136,7 +139,7 @@
       "id": "tracia",
       "name": "Tracia",
       "line": "Def",
-      "objective": "libre"
+      "objective": ""
     }
   ]
 }
