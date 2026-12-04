@@ -1,17 +1,22 @@
 {
-  "updated_at": "2026-12-04 00:07 UTC",
-  "warSize": "10v10",
+  "updated_at": "2026-12-04 00:27 UTC",
+  "warSize": "15v15",
   "selectedIds": [
     "b-2-spirit",
     "bruce-wayne",
     "civil-war",
-    "coronel",
-    "litozd",
+    "buddha",
     "jujo",
+    "litozd",
     "siniestro-slgdo",
-    "amaru83",
-    "barinas",
-    "buddha"
+    "stronghold",
+    "coronel",
+    "full-time",
+    "mayor",
+    "pal0",
+    "suleyman",
+    "teo",
+    "amaru83"
   ],
   "showOnlySelected": true,
   "players": [
@@ -19,43 +24,43 @@
       "id": "amaru83",
       "name": "AMARU83",
       "line": "Atk",
-      "objective": "libre"
+      "objective": "1"
     },
     {
       "id": "b-2-spirit",
       "name": "B-2 Spirit",
       "line": "Atk",
-      "objective": "3, 4"
+      "objective": "2"
     },
     {
       "id": "barinas",
       "name": "Barinas",
       "line": "Atk",
-      "objective": "libre"
+      "objective": ""
     },
     {
       "id": "bruce-wayne",
       "name": "Bruce Wayne",
       "line": "Atk",
-      "objective": "5, esperar"
+      "objective": "3"
     },
     {
       "id": "buddha",
       "name": "ɮʊɖɖɦǟ",
       "line": "Atk",
-      "objective": "7, 8"
+      "objective": "4"
     },
     {
       "id": "civil-war",
       "name": "Civil War",
       "line": "Atk",
-      "objective": "6"
+      "objective": "5"
     },
     {
       "id": "coronel",
       "name": "Coronel",
       "line": "Atk",
-      "objective": "esperar"
+      "objective": "6, 15"
     },
     {
       "id": "escipion",
@@ -67,7 +72,7 @@
       "id": "full-time",
       "name": "full time",
       "line": "Atk",
-      "objective": ""
+      "objective": "7"
     },
     {
       "id": "hattori",
@@ -79,19 +84,25 @@
       "id": "jujo",
       "name": "Jujo",
       "line": "Def",
-      "objective": "9,10 espiar 1,2"
+      "objective": "11,12,13,14"
+    },
+    {
+      "id": "lady-mx887ycz",
+      "name": "lady",
+      "line": "Atk",
+      "objective": ""
     },
     {
       "id": "litozd",
       "name": "LITOZD",
       "line": "Def",
-      "objective": "9,10 espiar 1,2"
+      "objective": "11,12,13,14"
     },
     {
       "id": "mayor",
       "name": "Mayor",
       "line": "Atk",
-      "objective": ""
+      "objective": "8"
     },
     {
       "id": "mirror",
@@ -103,13 +114,13 @@
       "id": "pal0",
       "name": "PAL0",
       "line": "Atk",
-      "objective": ""
+      "objective": "9"
     },
     {
       "id": "siniestro-slgdo",
       "name": "SINIESTRO",
       "line": "Def",
-      "objective": "9,10 espiar 1,2"
+      "objective": "11,12,13,14"
     },
     {
       "id": "stellium",
@@ -121,19 +132,19 @@
       "id": "stronghold",
       "name": "Stronghold",
       "line": "Def",
-      "objective": ""
+      "objective": "11,12,13,14"
     },
     {
       "id": "suleyman",
       "name": "Süleyman",
       "line": "Def",
-      "objective": ""
+      "objective": "11,12,13,14"
     },
     {
       "id": "teo",
       "name": "Teo",
       "line": "Atk",
-      "objective": ""
+      "objective": "10"
     },
     {
       "id": "tracia",
