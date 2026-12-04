@@ -27,13 +27,25 @@ import { computeSummaryStats, matchesWarFilters } from './utils/warUtils';
 const PAGE_SIZE = 25;
 
 function normalizeWarPlanSnapshot(snapshot: WarPlanSnapshot): WarPlanSnapshot {
+  const players = snapshot.players.map((player) =>
+    player.name === 'SINIESTRO.SLGDO'
+      ? { ...player, name: 'SINIESTRO' }
+      : player,
+  );
+  const validIds = new Set(players.map((player) => player.id));
+  const selectedIds = Array.isArray(snapshot.selectedIds)
+    ? snapshot.selectedIds.filter(
+        (id): id is string => typeof id === 'string' && validIds.has(id),
+      )
+    : undefined;
+  const showOnlySelected = Boolean(
+    snapshot.showOnlySelected && selectedIds && selectedIds.length >= 5,
+  );
+
   return {
     ...snapshot,
-    players: snapshot.players.map((player) =>
-      player.name === 'SINIESTRO.SLGDO'
-        ? { ...player, name: 'SINIESTRO' }
-        : player,
-    ),
+    ...(selectedIds !== undefined ? { selectedIds, showOnlySelected } : {}),
+    players,
   };
 }
 const VALID_OUTCOMES: OutcomeFilter[] = ['all', 'win', 'loss', 'time', 'close'];
@@ -406,20 +418,23 @@ export default function App() {
     [],
   );
 
-  const handleSaveWarPlan = useCallback(async () => {
-    if (!editorConfig?.token) {
-      setIsEditorModalOpen(true);
-      throw new Error('Activa el modo editor primero.');
-    }
+  const handleSaveWarPlan = useCallback(
+    async (planOverride?: WarPlanSnapshot) => {
+      if (!editorConfig?.token) {
+        setIsEditorModalOpen(true);
+        throw new Error('Activa el modo editor primero.');
+      }
 
-    const saved = await saveWarPlanToGitHub({
-      token: editorConfig.token,
-      repo: editorConfig.repo,
-      plan: warPlan,
-    });
-    setWarPlan(saved);
-    setHasUnsavedPlanChanges(false);
-  }, [editorConfig, warPlan]);
+      const saved = await saveWarPlanToGitHub({
+        token: editorConfig.token,
+        repo: editorConfig.repo,
+        plan: planOverride ?? warPlan,
+      });
+      setWarPlan(normalizeWarPlanSnapshot(saved));
+      setHasUnsavedPlanChanges(false);
+    },
+    [editorConfig, warPlan],
+  );
 
   return (
     <div className="min-h-screen bg-[radial-gradient(ellipse_at_78%_-10%,rgba(33,55,84,0.48)_0%,transparent_48%)] bg-[#0a111d]">
