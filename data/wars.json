@@ -1,12 +1,36 @@
 {
-  "updated_at": "2026-12-05 21:16 UTC",
+  "updated_at": "2026-12-06 03:55 UTC",
   "refresh_pages": 1,
   "alliance": {
     "glory": "21,400",
-    "rank": "#114",
-    "division": "Triumphant #114"
+    "rank": "#106",
+    "division": "Triumphant #106"
   },
   "wars": [
+    {
+      "page": 1,
+      "title": "COLOMBIA FORCE vs 7,641 PH Island",
+      "date": "2026/12/06",
+      "left": {
+        "name": "COLOMBIA FORCE",
+        "rank": "#114",
+        "glory": "21,400",
+        "division": "Triumphant #114"
+      },
+      "right": {
+        "name": "7,641 PH Island",
+        "rank": "#213",
+        "glory": "18,996",
+        "division": "Iconic #52"
+      },
+      "result": "171",
+      "stars": [
+        "—",
+        "—"
+      ],
+      "size": "—",
+      "notes": "Close War"
+    },
     {
       "page": 1,
       "title": "COLOMBIA FORCE vs PURGATORY",
