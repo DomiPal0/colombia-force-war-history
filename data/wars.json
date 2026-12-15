@@ -1,12 +1,36 @@
 {
-  "updated_at": "2026-12-14 10:42 UTC",
+  "updated_at": "2026-12-15 10:46 UTC",
   "refresh_pages": 1,
   "alliance": {
     "glory": "21,270",
-    "rank": "#128",
-    "division": "Triumphant #128"
+    "rank": "#130",
+    "division": "Triumphant #130"
   },
   "wars": [
+    {
+      "page": 1,
+      "title": "COLOMBIA FORCE vs Thunderdome",
+      "date": "2026/12/15",
+      "left": {
+        "name": "COLOMBIA FORCE",
+        "rank": "#128",
+        "glory": "21,270",
+        "division": "Triumphant #128"
+      },
+      "right": {
+        "name": "Thunderdome",
+        "rank": "#15",
+        "glory": "25,883",
+        "division": "Triumphant #15"
+      },
+      "result": "-24",
+      "stars": [
+        "—",
+        "—"
+      ],
+      "size": "—",
+      "notes": "—"
+    },
     {
       "page": 1,
       "title": "COLOMBIA FORCE vs Cамородки NEW",
