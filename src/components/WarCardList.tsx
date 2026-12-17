@@ -400,7 +400,7 @@ export function WarCardList({
 
                 {/* Lado Derecho: Rival alineado exactamente a la misma altura */}
                 <div className="min-w-0 text-left md:text-right">
-                  <h3 className="font-display text-[20px] font-extrabold leading-snug tracking-tight text-[#f7aa37] break-words">
+                  <h3 className="font-display text-[20px] font-extrabold leading-snug tracking-tight text-[#18c9c8] break-words">
                     {war.right.name}
                   </h3>
                   <p className="mt-1 text-xs text-slate-400">
