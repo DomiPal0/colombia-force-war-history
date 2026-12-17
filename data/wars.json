@@ -1,12 +1,36 @@
 {
-  "updated_at": "2026-12-16 21:41 UTC",
+  "updated_at": "2026-12-17 02:05 UTC",
   "refresh_pages": 1,
   "alliance": {
     "glory": "21,249",
-    "rank": "#130",
-    "division": "Triumphant #130"
+    "rank": "#132",
+    "division": "Triumphant #132"
   },
   "wars": [
+    {
+      "page": 1,
+      "title": "COLOMBIA FORCE vs Rebel Wizards",
+      "date": "2026/12/17",
+      "left": {
+        "name": "COLOMBIA FORCE",
+        "rank": "#130",
+        "glory": "21,249",
+        "division": "Triumphant #130"
+      },
+      "right": {
+        "name": "Rebel Wizards",
+        "rank": "#12",
+        "glory": "26,038",
+        "division": "Triumphant #12"
+      },
+      "result": "-21",
+      "stars": [
+        "—",
+        "—"
+      ],
+      "size": "—",
+      "notes": "—"
+    },
     {
       "page": 1,
       "title": "COLOMBIA FORCE vs Thunderdome",
