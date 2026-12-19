@@ -1,12 +1,36 @@
 {
-  "updated_at": "2026-12-18 18:04 UTC",
+  "updated_at": "2026-12-19 02:06 UTC",
   "refresh_pages": 1,
   "alliance": {
     "glory": "21,473",
-    "rank": "#132",
-    "division": "Triumphant #132"
+    "rank": "#126",
+    "division": "Triumphant #126"
   },
   "wars": [
+    {
+      "page": 1,
+      "title": "COLOMBIA FORCE vs 블랙스완",
+      "date": "2026/12/19",
+      "left": {
+        "name": "COLOMBIA FORCE",
+        "rank": "#132",
+        "glory": "21,473",
+        "division": "Triumphant #132"
+      },
+      "right": {
+        "name": "블랙스완",
+        "rank": "#166",
+        "glory": "20,343",
+        "division": "Triumphant #166"
+      },
+      "result": "224",
+      "stars": [
+        "—",
+        "—"
+      ],
+      "size": "—",
+      "notes": "Close War"
+    },
     {
       "page": 1,
       "title": "COLOMBIA FORCE vs Rebel Wizards",
