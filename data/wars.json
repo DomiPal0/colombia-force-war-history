@@ -1,12 +1,36 @@
 {
-  "updated_at": "2026-12-20 17:43 UTC",
+  "updated_at": "2026-12-21 02:00 UTC",
   "refresh_pages": 1,
   "alliance": {
-    "glory": "21,473",
-    "rank": "#127",
-    "division": "Triumphant #127"
+    "glory": "21,685",
+    "rank": "#121",
+    "division": "Triumphant #121"
   },
   "wars": [
+    {
+      "page": 1,
+      "title": "COLOMBIA FORCE vs Alliance - Ü30",
+      "date": "2026/12/21",
+      "left": {
+        "name": "COLOMBIA FORCE",
+        "rank": "#127",
+        "glory": "21,685",
+        "division": "Triumphant #127"
+      },
+      "right": {
+        "name": "Alliance - Ü30",
+        "rank": "#172",
+        "glory": "20,292",
+        "division": "Triumphant #172"
+      },
+      "result": "212",
+      "stars": [
+        "—",
+        "—"
+      ],
+      "size": "—",
+      "notes": "—"
+    },
     {
       "page": 1,
       "title": "COLOMBIA FORCE vs 블랙스완",
